@@ -1,0 +1,104 @@
+    .signup-container {
+      background-color: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      width: 360px;
+    }
+
+    .signup-container h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+      font-weight: 600;
+      color: #111;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .name-fields {
+      display: flex;
+      gap: 10px;
+    }
+
+    .phone-field {
+      display: flex;
+    }
+
+    .phone-field input {
+      flex: 1;
+    }
+
+    .phone-field span {
+      display: flex;
+      align-items: center;
+      padding: 0 10px;
+      background: #f0f0f0;
+      border: 1px solid #ccc;
+      border-radius: 8px 0 0 8px;
+    }
+
+    .password-wrapper {
+      position: relative;
+    }
+
+    .password-wrapper input {
+      width: 100%;
+      padding-right: 60px;
+    }
+
+    .toggle-password {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      font-size: 12px;
+      color: #666;
+    }
+
+    .form-note {
+      font-size: 12px;
+      color: #666;
+      margin-top: 4px;
+    }
+
+    .signup-btn {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      background: #9b59b6;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .signup-btn:hover {
+      background: #8e44ad;
+    }
+
+    .login-text {
+      text-align: center;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    .login-text a {
+      color: #9b59b6;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    
